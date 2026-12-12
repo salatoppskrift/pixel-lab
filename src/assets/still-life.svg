@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480">
+    <defs>
+        <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+            <stop stop-color="#f4ddbd"/>
+            <stop offset="1" stop-color="#654b72"/>
+        </linearGradient>
+        <linearGradient id="table" x1="0" y1="0" x2="0" y2="1">
+            <stop stop-color="#b68d61"/>
+            <stop offset="1" stop-color="#583b3b"/>
+        </linearGradient>
+        <radialGradient id="orange" cx=".32" cy=".25" r=".82">
+            <stop stop-color="#fff2ad"/>
+            <stop offset=".35" stop-color="#ffad29"/>
+            <stop offset="1" stop-color="#a53a16"/>
+        </radialGradient>
+        <radialGradient id="apple" cx=".29" cy=".22" r=".82">
+            <stop stop-color="#ffd0b4"/>
+            <stop offset=".32" stop-color="#e75440"/>
+            <stop offset="1" stop-color="#6d172a"/>
+        </radialGradient>
+        <linearGradient id="vase">
+            <stop stop-color="#164c64"/>
+            <stop offset=".35" stop-color="#66c2c1"/>
+            <stop offset=".65" stop-color="#29858c"/>
+            <stop offset="1" stop-color="#163a56"/>
+        </linearGradient>
+    </defs>
+    <rect width="720" height="480" fill="url(#wall)"/>
+    <path d="M0 0H240L0 300Z" fill="#fff3db" opacity=".38"/>
+    <rect y="325" width="720" height="155" fill="url(#table)"/>
+    <ellipse cx="390" cy="417" rx="265" ry="37" fill="#302131" opacity=".35"/>
+    <ellipse cx="248" cy="408" rx="172" ry="40" fill="#c7bdad"/>
+    <ellipse cx="248" cy="400" rx="153" ry="28" fill="#f2e7d6"/>
+    <path d="M482 132H558L550 194Q610 245 590 351Q585 392 520 395Q455 392 450 351Q430 245 490 194Z" fill="url(#vase)"/>
+    <ellipse cx="520" cy="132" rx="38" ry="10" fill="#184657"/>
+    <path d="M520 128Q519 62 470 35M526 129Q555 53 610 54M515 130Q491 91 443 90" fill="none" stroke="#294d34" stroke-width="5"/>
+    <path d="M471 35Q409 12 426 64Q453 75 471 35M610 54Q657 18 663 65Q635 96 610 54M443 90Q390 58 399 112Q431 130 443 90" fill="#527e42"/>
+    <circle cx="178" cy="354" r="51" fill="url(#orange)"/>
+    <circle cx="267" cy="342" r="59" fill="url(#apple)"/>
+    <path d="M267 287Q270 264 282 253" fill="none" stroke="#533c28" stroke-width="6" stroke-linecap="round"/>
+    <path d="M278 271Q305 244 327 261Q306 282 278 271" fill="#668347"/>
+    <circle cx="341" cy="378" r="44" fill="url(#orange)"/>
+</svg>
